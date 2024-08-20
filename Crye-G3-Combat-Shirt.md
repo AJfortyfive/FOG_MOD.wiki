@@ -7,7 +7,7 @@
     <th style="text-align:center;">Attachments</th>
     <th style="text-align:center;">Armor</th>
     <th style="text-align:center;">Insulation</th>
-    <th style="text-align:center;">Quick Bar bonus</th>
+    <th style="text-align:center;">Quick Bar Bonus</th>
     <th style="text-align:center;">Repairable</th>
     <th style="text-align:center;">Character Slot</th>
   </tr>
@@ -22,6 +22,7 @@
     <td style="text-align:center;">Body</td>
   </tr>
 </table>
+
 
 
 
