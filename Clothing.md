@@ -1,4 +1,4 @@
-# [Shirts](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Shirts)
+# Shirts
 
 | Category  | Description | Link |
 |-----------|-------------|------|
