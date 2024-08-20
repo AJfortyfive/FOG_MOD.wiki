@@ -12,10 +12,3 @@
 | NVG       | Detailed descriptions of Each NVG      | [Misc Gear](gear-overview/nvg) |
 | Misc Gear | Additional gear such as cosmetics and functional items     | [Misc Gear](gear-overview/misc) |
 
-# [Shirts](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Shirts)
-
-| Category  | Description | Link |
-|-----------|-------------|------|
-| Crye G3  | Detailed descriptions of tops, pants, and outerwear. | [Details](gear-overview/crye-g3) |
-| MTF     | Overview of tactical vests and attachments.          | [Details](gear-overview/mtf-shirt) |
-| Tac Hoodie   | Types of helmets and available customizations.       | [Details](gear-overview/tac-hoodie) |
