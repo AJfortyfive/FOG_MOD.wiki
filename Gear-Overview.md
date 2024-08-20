@@ -2,7 +2,7 @@
 
 | Category  | Description | Link |
 |-----------|-------------|------|
-| Clothing  | Detailed descriptions of tops, pants, and outerwear. | [Clothing](Gear-Overview/Clothing) |
+| Clothing  | Detailed descriptions of tops, pants, and outerwear. | [Clothing](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Clothing) |
 | Vests     | Overview of tactical vests and attachments.          | [Vests](gear-overview/vests) |
 | Helmets   | Types of helmets and available customizations.       | [Helmets](gear-overview/helmets) |
 | Belts     | Detailed descriptions of each belt and their attachments   | [Belts](gear-overview/belts) |
