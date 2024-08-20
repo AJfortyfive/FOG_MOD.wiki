@@ -1,6 +1,7 @@
 # FOG_Crye_G3_Shirt_ColorBase
 
 * This item has 3 sleeve states. The player can roll their sleeves by wearing it on their body and then pressing and holding "O". This key bind can be changed.
+
 | Example | State |
 |-------------|------------------|
 | ![CryeG3_CB_full](https://github.com/user-attachments/assets/00ba6db8-ae2b-4427-887b-ec46ac1a1eca) | Full Sleeves|
