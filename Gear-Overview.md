@@ -2,7 +2,7 @@
 
 | Category  | Description | Link |
 |-----------|-------------|------|
-| Clothing  | Detailed descriptions of tops, pants, and outerwear. | [Details](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Clothing) |
+| Clothing  | Detailed descriptions of tops, pants, and outerwear. | [Details](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Crye-G3-Combat-Shirt) |
 | Vests     | Overview of tactical vests and attachments.          | [Vests](gear-overview/vests) |
 | Helmets   | Types of helmets and available customizations.       | [Helmets](gear-overview/helmets) |
 | Belts     | Detailed descriptions of each belt and their attachments   | [Belts](gear-overview/belts) |
