@@ -1,4 +1,6 @@
+![FOG_CAG_banner](https://github.com/user-attachments/assets/baa26ff5-5f4d-4aae-aa7f-49b530c7794a)
 # Forward Operator Gear
+
 
 Welcome to the official wiki for the Forward Operator Gear mod for DayZ. This mod introduces a variety of high-quality, customizable gear to enhance your DayZ experience.
 
