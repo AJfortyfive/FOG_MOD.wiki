@@ -1,38 +1,38 @@
 FOG_Crye_G3_Shirt_ColorBase
 
-| Example | Classname | Link |
-|-------------|------|------|
-| placeholder | FOG_Crye_G3_Shirt_MC| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_MCB| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_MCT| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_MCA| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_MCAL| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_6CD| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_AOR1| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_AOR2| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_Black| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_CB| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_DCU| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_DTGR| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_Grey| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_M81| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_MARPAT| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_RDBS| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_TGR| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_RG_BlackTrim| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_MC_FRACU| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_MC_BlackTrim| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_MC_Patagonia| placeholder |
-| placeholder | FOG_Crye_G2_Shirt_MC| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_Blue| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_AMCU| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_ALPF| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_DNC| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_DPM| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_ERDL_Red| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_KHK| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_Pantera| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_BTGR| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_KBTGR| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_RTGR| placeholder |
-| placeholder | FOG_Crye_G3_Shirt_UCP| placeholder |
+| Example | Classname |
+|-------------|------------------|
+| placeholder | FOG_Crye_G3_Shirt_MC|
+| placeholder | FOG_Crye_G3_Shirt_MCB|
+| placeholder | FOG_Crye_G3_Shirt_MCT|
+| placeholder | FOG_Crye_G3_Shirt_MCA|
+| placeholder | FOG_Crye_G3_Shirt_MCAL|
+| placeholder | FOG_Crye_G3_Shirt_6CD|
+| placeholder | FOG_Crye_G3_Shirt_AOR1|
+| placeholder | FOG_Crye_G3_Shirt_AOR2|
+| placeholder | FOG_Crye_G3_Shirt_Black|
+| placeholder | FOG_Crye_G3_Shirt_CB|
+| placeholder | FOG_Crye_G3_Shirt_DCU|
+| placeholder | FOG_Crye_G3_Shirt_DTGR|
+| placeholder | FOG_Crye_G3_Shirt_Grey|
+| placeholder | FOG_Crye_G3_Shirt_M81|
+| placeholder | FOG_Crye_G3_Shirt_MARPAT|
+| placeholder | FOG_Crye_G3_Shirt_RDBS|
+| placeholder | FOG_Crye_G3_Shirt_TGR|
+| placeholder | FOG_Crye_G3_Shirt_RG_BlackTrim|
+| placeholder | FOG_Crye_G3_Shirt_MC_FRACU|
+| placeholder | FOG_Crye_G3_Shirt_MC_BlackTrim|
+| placeholder | FOG_Crye_G3_Shirt_MC_Patagonia|
+| placeholder | FOG_Crye_G2_Shirt_MC|
+| placeholder | FOG_Crye_G3_Shirt_Blue|
+| placeholder | FOG_Crye_G3_Shirt_AMCU|
+| placeholder | FOG_Crye_G3_Shirt_ALPF|
+| placeholder | FOG_Crye_G3_Shirt_DNC|
+| placeholder | FOG_Crye_G3_Shirt_DPM|
+| placeholder | FOG_Crye_G3_Shirt_ERDL_Red|
+| placeholder | FOG_Crye_G3_Shirt_KHK|
+| placeholder | FOG_Crye_G3_Shirt_Pantera|
+| placeholder | FOG_Crye_G3_Shirt_BTGR|
+| placeholder | FOG_Crye_G3_Shirt_KBTGR|
+| placeholder | FOG_Crye_G3_Shirt_RTGR|
+| placeholder | FOG_Crye_G3_Shirt_UCP|
