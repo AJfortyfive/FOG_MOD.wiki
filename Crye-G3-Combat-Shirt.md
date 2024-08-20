@@ -1,13 +1,5 @@
 # FOG_Crye_G3_Shirt_ColorBase
 
-* This item has 3 sleeve states. The player can roll their sleeves by wearing it on their body and then pressing and holding "O". This key bind can be changed.
-
-| Example | State |
-|-------------|------------------|
-| ![CryeG3_CB_full](https://github.com/user-attachments/assets/00ba6db8-ae2b-4427-887b-ec46ac1a1eca) | Full Sleeves|
-| ![CryeG3_CB_mid](https://github.com/user-attachments/assets/29b18799-0f81-4ac3-978b-5bd0ea30d0a4) | Quarter Rolled Sleeves|
-| ![CryeG3_CB_short](https://github.com/user-attachments/assets/39617935-9793-4a0d-ba05-c3977d6fe435) | Half Rolled Sleeves|
-
 ## Information
 
 - **Item Size:** 4x3
@@ -18,6 +10,15 @@
 - **Quick Bar Bonus:** 2
 - **Repairable with:** Duct tape, Sewing Kit
 - **Character Slot:** Body
+
+* This item has 3 sleeve states. The player can roll their sleeves by wearing it on their body and then pressing and holding "O". This key bind can be changed.
+
+| Example | State |
+|-------------|------------------|
+| ![CryeG3_CB_full](https://github.com/user-attachments/assets/00ba6db8-ae2b-4427-887b-ec46ac1a1eca) | Full Sleeves|
+| ![CryeG3_CB_mid](https://github.com/user-attachments/assets/29b18799-0f81-4ac3-978b-5bd0ea30d0a4) | Quarter Rolled Sleeves|
+| ![CryeG3_CB_short](https://github.com/user-attachments/assets/39617935-9793-4a0d-ba05-c3977d6fe435) | Half Rolled Sleeves|
+
 
 ## Classnames
 
