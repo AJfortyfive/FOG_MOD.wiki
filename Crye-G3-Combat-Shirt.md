@@ -2,26 +2,27 @@
 
 <table>
   <tr>
-    <th style="width:100px; text-align:center;">Item Size</th>
-    <th style="width:100px; text-align:center;">Cargo Size</th>
-    <th style="width:150px; text-align:center;">Attachments</th>
-    <th style="width:80px; text-align:center;">Armor</th>
-    <th style="width:100px; text-align:center;">Insulation</th>
-    <th style="width:150px; text-align:center;">Quick Bar Bonus</th>
-    <th style="width:150px; text-align:center;">Repairable</th>
-    <th style="width:120px; text-align:center;">Character Slot</th>
+    <th style="display:flex; justify-content:center;">Item Size</th>
+    <th style="display:flex; justify-content:center;">Cargo Size</th>
+    <th style="display:flex; justify-content:center;">Attachments</th>
+    <th style="display:flex; justify-content:center;">Armor</th>
+    <th style="display:flex; justify-content:center;">Insulation</th>
+    <th style="display:flex; justify-content:center;">Quick Bar Bonus</th>
+    <th style="display:flex; justify-content:center;">Repairable</th>
+    <th style="display:flex; justify-content:center;">Character Slot</th>
   </tr>
   <tr>
-    <td style="text-align:center;">4x3</td>
-    <td style="text-align:center;">30 slots</td>
-    <td style="text-align:center;">Small Patch</td>
-    <td style="text-align:center;">None</td>
-    <td style="text-align:center;">Medium</td>
-    <td style="text-align:center;">2</td>
-    <td style="text-align:center;">Duct tape, Sewing Kit</td>
-    <td style="text-align:center;">Body</td>
+    <td style="display:flex; justify-content:center;">4x3</td>
+    <td style="display:flex; justify-content:center;">30 slots</td>
+    <td style="display:flex; justify-content:center;">Small Patch</td>
+    <td style="display:flex; justify-content:center;">None</td>
+    <td style="display:flex; justify-content:center;">Medium</td>
+    <td style="display:flex; justify-content:center;">2</td>
+    <td style="display:flex; justify-content:center;">Duct tape, Sewing Kit</td>
+    <td style="display:flex; justify-content:center;">Body</td>
   </tr>
 </table>
+
 
 | Example | Classname |
 |-------------|------------------|
