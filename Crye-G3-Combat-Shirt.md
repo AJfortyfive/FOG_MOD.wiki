@@ -2,26 +2,27 @@
 
 <table>
   <tr>
-    <th style="display:flex; justify-content:center;">Item Size</th>
-    <th style="display:flex; justify-content:center;">Cargo Size</th>
-    <th style="display:flex; justify-content:center;">Attachments</th>
-    <th style="display:flex; justify-content:center;">Armor</th>
-    <th style="display:flex; justify-content:center;">Insulation</th>
-    <th style="display:flex; justify-content:center;">Quick Bar Bonus</th>
-    <th style="display:flex; justify-content:center;">Repairable</th>
-    <th style="display:flex; justify-content:center;">Character Slot</th>
+    <th><div style="text-align: center;">Item Size</div></th>
+    <th><div style="text-align: center;">Cargo Size</div></th>
+    <th><div style="text-align: center;">Attachments</div></th>
+    <th><div style="text-align: center;">Armor</div></th>
+    <th><div style="text-align: center;">Insulation</div></th>
+    <th><div style="text-align: center;">Quick Bar Bonus</div></th>
+    <th><div style="text-align: center;">Repairable</div></th>
+    <th><div style="text-align: center;">Character Slot</div></th>
   </tr>
   <tr>
-    <td style="display:flex; justify-content:center;">4x3</td>
-    <td style="display:flex; justify-content:center;">30 slots</td>
-    <td style="display:flex; justify-content:center;">Small Patch</td>
-    <td style="display:flex; justify-content:center;">None</td>
-    <td style="display:flex; justify-content:center;">Medium</td>
-    <td style="display:flex; justify-content:center;">2</td>
-    <td style="display:flex; justify-content:center;">Duct tape, Sewing Kit</td>
-    <td style="display:flex; justify-content:center;">Body</td>
+    <td><div style="text-align: center;">4x3</div></td>
+    <td><div style="text-align: center;">30 slots</div></td>
+    <td><div style="text-align: center;">Small Patch</div></td>
+    <td><div style="text-align: center;">None</div></td>
+    <td><div style="text-align: center;">Medium</div></td>
+    <td><div style="text-align: center;">2</div></td>
+    <td><div style="text-align: center;">Duct tape, Sewing Kit</div></td>
+    <td><div style="text-align: center;">Body</div></td>
   </tr>
 </table>
+
 
 
 | Example | Classname |
