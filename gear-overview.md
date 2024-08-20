@@ -12,7 +12,7 @@
 | NVG       | Detailed descriptions of Each NVG      | [Misc Gear](gear-overview/nvg) |
 | Misc Gear | Additional gear such as cosmetics and functional items     | [Misc Gear](gear-overview/misc) |
 
-# Shirts
+# [Shirts](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Shirts)
 
 | Category  | Description | Link |
 |-----------|-------------|------|
