@@ -2,14 +2,14 @@
 
 <table>
   <tr>
-    <th style="text-align:center;">Item Size</th>
-    <th style="text-align:center;">Cargo Size</th>
-    <th style="text-align:center;">Attachments</th>
-    <th style="text-align:center;">Armor</th>
-    <th style="text-align:center;">Insulation</th>
-    <th style="text-align:center;">Quick Bar Bonus</th>
-    <th style="text-align:center;">Repairable</th>
-    <th style="text-align:center;">Character Slot</th>
+    <th style="width:100px; text-align:center;">Item Size</th>
+    <th style="width:100px; text-align:center;">Cargo Size</th>
+    <th style="width:150px; text-align:center;">Attachments</th>
+    <th style="width:80px; text-align:center;">Armor</th>
+    <th style="width:100px; text-align:center;">Insulation</th>
+    <th style="width:150px; text-align:center;">Quick Bar Bonus</th>
+    <th style="width:150px; text-align:center;">Repairable</th>
+    <th style="width:120px; text-align:center;">Character Slot</th>
   </tr>
   <tr>
     <td style="text-align:center;">4x3</td>
@@ -22,6 +22,7 @@
     <td style="text-align:center;">Body</td>
   </tr>
 </table>
+
 
 
 
