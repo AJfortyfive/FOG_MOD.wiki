@@ -1,27 +1,8 @@
 ## FOG_Crye_G3_Shirt_ColorBase
 
-<table>
-  <tr>
-    <th><div style="text-align: center;">Item Size</div></th>
-    <th><div style="text-align: center;">Cargo Size</div></th>
-    <th><div style="text-align: center;">Attachments</div></th>
-    <th><div style="text-align: center;">Armor</div></th>
-    <th><div style="text-align: center;">Insulation</div></th>
-    <th><div style="text-align: center;">Quick Bar Bonus</div></th>
-    <th><div style="text-align: center;">Repairable</div></th>
-    <th><div style="text-align: center;">Character Slot</div></th>
-  </tr>
-  <tr>
-    <td><div style="text-align: center;">4x3</div></td>
-    <td><div style="text-align: center;">30 slots</div></td>
-    <td><div style="text-align: center;">Small Patch</div></td>
-    <td><div style="text-align: center;">None</div></td>
-    <td><div style="text-align: center;">Medium</div></td>
-    <td><div style="text-align: center;">2</div></td>
-    <td><div style="text-align: center;">Duct tape, Sewing Kit</div></td>
-    <td><div style="text-align: center;">Body</div></td>
-  </tr>
-</table>
+|    Item Size    |   Cargo Size   |   Attachments  |    Armor    |  Insulation  | Quick Bar Bonus |   Repairable   |  Character Slot |
+|-----------------|----------------|----------------|-------------|--------------|-----------------|----------------|-----------------|
+|      4x3        |    30 slots    |  Small Patch   |    None     |    Medium    |        2        | Duct tape, Sewing Kit |      Body       |
 
 
 
