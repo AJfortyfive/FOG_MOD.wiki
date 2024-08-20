@@ -1,1 +1,3 @@
-test
+FOG_Crye_G3_Shirt_ColorBase
+
+FOG_Crye_G3_Shirt_MC
