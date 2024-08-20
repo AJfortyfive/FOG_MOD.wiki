@@ -2,7 +2,7 @@
 
 | Category  | Description | Link |
 |-----------|-------------|------|
-| Clothing  | Detailed descriptions of tops, pants, and outerwear. | [Clothing](gear/clothing) |
+| Clothing  | Detailed descriptions of tops, pants, and outerwear. | [Clothing](gear/Clothing) |
 | Vests     | Overview of tactical vests and attachments.          | [Vests](gear/vests) |
 | Helmets   | Types of helmets and available customizations.       | [Helmets](gear/helmets) |
 | Belts     | Detailed descriptions of each belt and their attachments   | [Belts](gear/belts) |
