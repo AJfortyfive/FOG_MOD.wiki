@@ -11,6 +11,7 @@
 - **Repairable with:** Duct tape, Sewing Kit
 - **Character Slot:** Body
 
+## Classnames
 
 | Example | Classname |
 |-------------|------------------|
