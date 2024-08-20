@@ -1,4 +1,9 @@
-FOG_Crye_G3_Shirt_ColorBase
+## FOG_Crye_G3_Shirt_ColorBase
+
+| Item Size | Cargo Size | Attachments | Armor | Insulation | Quick Bar bonus | Repairable | Character Slot
+|----------|----------|--------|---------|---------|---------|---------|---------|
+| 4x3 | 30 slots | Small Patch | None | Medium | 2 | Duct tape, Sewing Kit | Body |
+
 
 | Example | Classname |
 |-------------|------------------|
