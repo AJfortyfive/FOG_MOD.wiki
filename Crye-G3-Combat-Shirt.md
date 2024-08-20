@@ -1,6 +1,6 @@
-## FOG_Crye_G3_Shirt_ColorBase
+### FOG_Crye_G3_Shirt_ColorBase
 
-### Gear Information
+## Information
 
 - **Item Size:** 4x3
 - **Cargo Size:** 30 slots
