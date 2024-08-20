@@ -23,12 +23,6 @@
   </tr>
 </table>
 
-
-
-
-
-
-
 | Example | Classname |
 |-------------|------------------|
 | placeholder | FOG_Crye_G3_Shirt_MC|
