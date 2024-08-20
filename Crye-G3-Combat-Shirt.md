@@ -2,7 +2,8 @@
 
 | Item Size  | Cargo Size   | Attachments   | Armor   | Insulation   | Quick Bar bonus   | Repairable   | Character Slot   |
 |------------|--------------|---------------|---------|--------------|-------------------|--------------|------------------|
-| <center>4x3</center>  | <center>30 slots</center> | <center>Small Patch</center> | <center>None</center> | <center>Medium</center> | <center>2</center> | <center>Duct tape, Sewing Kit</center> | <center>Body</center> |
+|    4x3     |  30 slots    |  Small Patch  |  None   |   Medium     |         2         |  Duct tape, Sewing Kit  |      Body       |
+
 
 
 
