@@ -10,8 +10,18 @@ Welcome to the official wiki for the Forward Operator Gear mod for DayZ. This mo
 ## Installation
 To install the mod, subscribe to it on the Steam Workshop and ensure it’s loaded in your server’s mod list.
 
-## Navigation
-- [Gear Overview](gear-overview)
-- [Server Owner Resources](server-owner-resources)
-- [Modding Forward Operator Gear](modding-guide)
-- [FAQ](faq)
+# Wiki Navigation
+
+## Gear Overview
+- [Clothing](gear-overview/clothing)
+- [Vests](gear-overview/vests)
+- [Helmets](gear-overview/helmets)
+
+## Server Owner Resources
+- [types.xml Guide](server-resources/types-xml-guide)
+- [Classname Lists](server-resources/classname-lists)
+
+## Modding Forward Operator Gear
+- [Introduction](modding-guide/introduction)
+- [Modding Guidelines](modding-guide/modding-guidelines)
+
