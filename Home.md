@@ -12,7 +12,7 @@ To install the mod, subscribe to it on the Steam Workshop and ensure it’s load
 
 # Wiki Navigation
 
-## Gear Overview
+## [Gear Overview](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Gear-Overview)
 - [Clothing](gear-overview/clothing)
 - [Vests](gear-overview/vests)
 - [Helmets](gear-overview/helmets)
