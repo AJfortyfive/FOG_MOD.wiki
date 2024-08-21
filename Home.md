@@ -16,7 +16,7 @@ To install the mod, subscribe to it on the Steam Workshop and ensure it’s load
 
 ## [Item Overview](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Item-Overview)
 - [Shirts](https://github.com/AJfortyfive/FOG_MOD/wiki/02-‐-Clothing#shirts)
-- [Pants](https://github.com/AJfortyfive/FOG_MOD_Wiki/wiki/Clothing)
+- [Pants](https://github.com/AJfortyfive/FOG_MOD/wiki/02-‐-Clothing#pants)
 - [Hats](gear-overview/helmets)
 - [Shoes](gear-overview/helmets)
 - [Masks](gear-overview/helmets)
