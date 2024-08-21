@@ -1,4 +1,9 @@
 ![FOG_CAG_banner](https://github.com/user-attachments/assets/baa26ff5-5f4d-4aae-aa7f-49b530c7794a)
+
+
+# THIS WIKI IS A WORK IN PROGRESS
+
+
 # Forward Operator Gear
 
 
