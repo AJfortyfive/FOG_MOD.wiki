@@ -1,4 +1,4 @@
-# Shoes
+# Masks
 
 | Example | Name | Description | Link |
 |-----------------|-----------|----------------------|------|
