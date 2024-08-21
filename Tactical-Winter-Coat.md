@@ -15,35 +15,4 @@
 
 | Example | Classname |
 |-------------|------------------|
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
-| placeholder | placeholder |
+| placeholder | FOG_Shirt_Tactical_Coat_Black|
