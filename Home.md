@@ -30,7 +30,7 @@ To install the mod, subscribe to it on the Steam Workshop and ensure it’s load
 - [Helmets](gear-overview/helmets)
 
 ## Server Owner Resources
-- [Central Economy Configuration](Central-Economy-Types-Configuration)
+- [Central Economy Configuration](Central-Economy-Configuration)
 - [Classname Lists](server-resources/classname-lists)
 
 ## Modding Forward Operator Gear
