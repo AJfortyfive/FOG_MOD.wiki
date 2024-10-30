@@ -17,7 +17,11 @@ Open the provided cfgeconomycore.xml file and locate the FOG_CE section.
 Copy the FOG_CE part of the template.
 Open the cfgeconomycore.xml on your server and paste the FOG_CE configuration into the appropriate section, merging it with the existing settings.
 
-## Save Changes and Restart the Server
-After updating, save the cfgeconomycore.xml file and restart the server to apply the new configuration.
+## Modify types.xml and spawnabletypes.xml
+Open the types.xml and spawnabletypes.xml files in the FOG_CE folder on your server.
+Adjust these files according to your server’s specific loot, spawn, and balance preferences.
+Validate the files with an XML Validator.
 
+## Save Changes and Restart the Server
+After making the updates, save the files, and restart the server to apply the new configurations. Note that servers that don't wipe after Central Economy changes will need time to cycle out the loot. this can take days or weeks depending on player count/how active the server is. 
 
