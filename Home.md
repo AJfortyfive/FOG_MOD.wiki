@@ -31,7 +31,7 @@ To install the mod, subscribe to it on the Steam Workshop and ensure it’s load
 
 ## Server Owner Resources
 - [Central Economy Configuration](Central-Economy-Configuration)
-- [Classname Lists](server-resources/classname-lists)
+- [Classname List](https://github.com/AJfortyfive/FOG_MOD/blob/main/classnames.txt)
 
 ## Modding Forward Operator Gear
 - [Introduction](modding-guide/introduction)
