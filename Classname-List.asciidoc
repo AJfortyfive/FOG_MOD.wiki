@@ -1,4 +1,5 @@
-+FOG_FieldPants_GreyFOG_FieldPants_RG
+FOG_FieldPants_Grey
+FOG_FieldPants_RG
 FOG_FieldPants_CB
 FOG_FieldPants_KHK
 FOG_FieldPants_Black
@@ -69,7 +70,6 @@ FOG_MTF_Pants_ERDL
 FOG_MTF_Pants_MC
 FOG_MTF_Pants_MCB
 FOG_MTF_Pants_FK
-
 FOG_MTF_Pants_TS
 FOG_UFP_Pants_Black
 FOG_UFP_Pants_Grey
@@ -1095,4 +1095,3 @@ FOG_Vest_JPC_RG
 FOG_Vest_JPC_AOR1
 FOG_Vest_JPC_AOR2
 FOG_Vest_JPC_ALP
-+
