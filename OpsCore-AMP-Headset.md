@@ -1,34 +1,32 @@
-# OpsCore AMP Headset
+# Opscore Amp Headset
 
-*Headphones with Arms. This advanced tactical communications headset integrates seamlessly with Ops-Core helmets and accessories to create a lightweight protective headborne system for any mission and environment.*
+*Opscore Amp standalone earpro.*
 
 | | |
 |---|---|
-| **Fits in** | [Arm Headphones](Attachment-Slots#fog-ear-cover) |
+| **Worn in** | Head, Face, [Headset](Attachment-Slots#fog-headset-slot) |
+| **Item size** | 2×2 |
 | **Weight** | 50 g |
-| **Durability** | 300 HP |
+| **Insulation** | 0.2 |
+| **Max wetness** | 1 |
+| **Durability** | 350 HP |
 | **Repair with** | Electronic Repair Kit, Sewing Kit |
-
-## Features
-
-- **Flip up/down:** on the helmet, use the action menu to flip the headphones up or down.
 
 ## Fits on
 
-[AJs Fast SF Helmet](AJs-Fast-SF-Helmet), [Crye Airframe](Crye-Airframe), [Fast Bump Helmet](Fast-Bump-Helmet), [Fast MT Super HighCut Helmet](Fast-MT-Super-HighCut-Helmet), [Fast SF Helmet](Fast-SF-Helmet), [Galvion Caimen Helmet](Galvion-Caimen-Helmet), [MTEK Flux Helmet](MTEK-Flux-Helmet), [Team Wendy Exfil](Team-Wendy-Exfil)
+[Fleece Cap](Fleece-Cap), [Ghost's New Mask](Ghost-s-New-Mask), [MICH 2000 Helmet](MICH-2000-Helmet), [MICH 2002 Helmet](MICH-2002-Helmet), [Ronin Ballcap](Ronin-Ballcap), [Watch Cap](Watch-Cap)
 
-## Variants (5)
+## Variants (4)
 
 | Variant | Classname |
 |---|---|
-| Black | `FOG_AMP_Black` |
-| Multicam | `FOG_AMP_MC` |
-| Multicam Black | `FOG_AMP_MCB` |
-| MCBT | `FOG_AMP_MCBT` |
-| Tan | `FOG_AMP_Tan` |
+| Black | `FOG_AMP_Headset_Black` |
+| Grey | `FOG_AMP_Headset_Grey` |
+| Ranger Green | `FOG_AMP_Headset_RG` |
+| Tan | `FOG_AMP_Headset_Tan` |
 
-Base class for server modding: `FOG_AMP_ColorBase`
+Base class for server modding: `FOG_AMP_Headset_ColorBase`
 
 
 ---
-[← Helmet Accessories](Helmet-Accessories) · [Home](Home)
+[← Hats and Headsets](Hats-and-Headsets) · [Home](Home)
