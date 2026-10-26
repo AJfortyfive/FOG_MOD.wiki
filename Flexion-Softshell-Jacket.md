@@ -1,25 +1,35 @@
-# FOG_Jacket_SoftShell_ColorBase
+# Flexion Softshell Jacket
 
-## Information
+*A warm jacket. Designed with the operator in mind.*
 
-- **Item Size:** 4x3
-- **Cargo Size:** 30 slots
-- **Attachments:** None
-- **Armor:** None
-- **Insulation:** Best
-- **Quick Bar Bonus:** 2
-- **Repairable with:** Duct tape, Sewing Kit
-- **Character Slot:** Body
+| | |
+|---|---|
+| **Worn in** | Shirt / Jacket |
+| **Item size** | 4×3 |
+| **Storage** | 6×5 (30 slots) |
+| **Weight** | 670 g |
+| **Insulation** | 0.9 |
+| **Max wetness** | 0.25 |
+| **Quickbar slots** | +2 |
+| **Durability** | 300 HP |
+| **Repair with** | Sewing Kit, Duct Tape |
 
-## Classnames
+## Variants (9)
 
-| Example | Classname |
-|-------------|------------------|
-| placeholder | FOG_Jacket_SoftShell_Tan|
-| placeholder | FOG_Jacket_SoftShell_Black|
-| placeholder | FOG_Jacket_SoftShell_RG|
-| placeholder | FOG_Jacket_SoftShell_CB|
-| placeholder | FOG_Jacket_SoftShell_Grey|
-| placeholder | FOG_Jacket_SoftShell_ERDL|
-| placeholder | FOG_Jacket_SoftShell_MC|
-| placeholder | FOG_Jacket_SoftShell_MCB|
+| Variant | Classname |
+|---|---|
+| Black | `FOG_Jacket_SoftShell_Black` |
+| Coyote Brown | `FOG_Jacket_SoftShell_CB` |
+| ERDL | `FOG_Jacket_SoftShell_ERDL` |
+| Grey | `FOG_Jacket_SoftShell_Grey` |
+| Multicam | `FOG_Jacket_SoftShell_MC` |
+| Multicam Black | `FOG_Jacket_SoftShell_MCB` |
+| Ranger Green | `FOG_Jacket_SoftShell_RG` |
+| Tan | `FOG_Jacket_SoftShell_Tan` |
+| White | `FOG_Jacket_SoftShell_White` |
+
+Base class for server modding: `FOG_Jacket_SoftShell_ColorBase`
+
+
+---
+[← Shirts and Jackets](Shirts-and-Jackets) · [Home](Home)

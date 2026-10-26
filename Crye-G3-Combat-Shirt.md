@@ -1,60 +1,75 @@
-# FOG_Crye_G3_Shirt_ColorBase
+# Crye G3 Combat Shirt
 
-## Information
+*Crye G3 Combat Shirt. Press and hold O to roll your sleeves*
 
-- **Item Size:** 4x3
-- **Cargo Size:** 30 slots
-- **Attachments:** Small Patch
-- **Armor:** None
-- **Insulation:** Medium
-- **Quick Bar Bonus:** 2
-- **Repairable with:** Duct tape, Sewing Kit
-- **Character Slot:** Body
+![Crye G3 Combat Shirt](https://github.com/user-attachments/assets/dc1e82b3-65c6-4845-a932-6064f063e3ff)
 
-* This item has 3 sleeve states. The player can roll their sleeves by wearing it on their body and then pressing and holding "O". This key bind can be changed.
+| | |
+|---|---|
+| **Worn in** | Shirt / Jacket |
+| **Item size** | 5×4 |
+| **Storage** | 7×6 (42 slots) |
+| **Weight** | 270 g |
+| **Insulation** | 0.5 |
+| **Max wetness** | 0.7 |
+| **Quickbar slots** | +1 |
+| **Durability** | 700 HP |
+| **Repair with** | Sewing Kit, Duct Tape |
 
-| Example | State |
-|-------------|------------------|
-| ![CryeG3_CB_full](https://github.com/user-attachments/assets/00ba6db8-ae2b-4427-887b-ec46ac1a1eca) | Full Sleeves|
-| ![CryeG3_CB_mid](https://github.com/user-attachments/assets/29b18799-0f81-4ac3-978b-5bd0ea30d0a4) | Quarter Rolled Sleeves|
-| ![CryeG3_CB_short](https://github.com/user-attachments/assets/39617935-9793-4a0d-ba05-c3977d6fe435) | Half Rolled Sleeves|
+## Features
+
+- **Roll sleeves:** while wearing it, hold **O** to cycle full, quarter rolled and half rolled sleeves. The key can be changed in Controls under FOG.
+
+| Full | Quarter rolled | Half rolled |
+|---|---|---|
+| ![Full sleeves](https://github.com/user-attachments/assets/00ba6db8-ae2b-4427-887b-ec46ac1a1eca) | ![Quarter rolled](https://github.com/user-attachments/assets/29b18799-0f81-4ac3-978b-5bd0ea30d0a4) | ![Half rolled](https://github.com/user-attachments/assets/39617935-9793-4a0d-ba05-c3977d6fe435) |
+
+## Attachment slots
+
+- **[Small Morale Patch](Attachment-Slots#fog-small-patch)**: [Small Patch](Small-Patch)
+
+## Variants (35)
+
+| Variant | Classname |
+|---|---|
+| 6-Color Desert | `FOG_Crye_G3_Shirt_6CD` |
+| ALPF | `FOG_Crye_G3_Shirt_ALPF` |
+| AMCU | `FOG_Crye_G3_Shirt_AMCU` |
+| AOR1 | `FOG_Crye_G3_Shirt_AOR1` |
+| AOR2 | `FOG_Crye_G3_Shirt_AOR2` |
+| Black | `FOG_Crye_G3_Shirt_Black` |
+| Blue | `FOG_Crye_G3_Shirt_Blue` |
+| BTGR | `FOG_Crye_G3_Shirt_BTGR` |
+| Coyote Brown | `FOG_Crye_G3_Shirt_CB` |
+| DCU | `FOG_Crye_G3_Shirt_DCU` |
+| Desert Night Camo | `FOG_Crye_G3_Shirt_DNC` |
+| DPM | `FOG_Crye_G3_Shirt_DPM` |
+| Desert Tiger Stripe | `FOG_Crye_G3_Shirt_DTGR` |
+| ERDL Red | `FOG_Crye_G3_Shirt_ERDL_Red` |
+| Grey | `FOG_Crye_G3_Shirt_Grey` |
+| KBTGR | `FOG_Crye_G3_Shirt_KBTGR` |
+| Khaki | `FOG_Crye_G3_Shirt_KHK` |
+| M81 Woodland | `FOG_Crye_G3_Shirt_M81` |
+| MARPAT | `FOG_Crye_G3_Shirt_MARPAT` |
+| Multicam | `FOG_Crye_G3_Shirt_MC` |
+| Multicam Black Trim | `FOG_Crye_G3_Shirt_MC_BlackTrim` |
+| Multicam FRACU | `FOG_Crye_G3_Shirt_MC_FRACU` |
+| Multicam Patagonia | `FOG_Crye_G3_Shirt_MC_Patagonia` |
+| Multicam Arid | `FOG_Crye_G3_Shirt_MCA` |
+| Multicam Alpine | `FOG_Crye_G3_Shirt_MCAL` |
+| Multicam Black | `FOG_Crye_G3_Shirt_MCB` |
+| Multicam Tropic | `FOG_Crye_G3_Shirt_MCT` |
+| Pantera | `FOG_Crye_G3_Shirt_Pantera` |
+| RDBS | `FOG_Crye_G3_Shirt_RDBS` |
+| Ranger Green | `FOG_Crye_G3_Shirt_RG` |
+| Ranger Green Black Trim | `FOG_Crye_G3_Shirt_RG_BlackTrim` |
+| RTGR | `FOG_Crye_G3_Shirt_RTGR` |
+| Tiger Stripe | `FOG_Crye_G3_Shirt_TGR` |
+| UCP | `FOG_Crye_G3_Shirt_UCP` |
+| White | `FOG_Crye_G3_Shirt_White` |
+
+Base class for server modding: `FOG_Crye_G3_Shirt_ColorBase`
 
 
-## Classnames
-
-| Example | Classname |
-|-------------|------------------|
-| placeholder | FOG_Crye_G3_Shirt_MC|
-| placeholder | FOG_Crye_G3_Shirt_MCB|
-| placeholder | FOG_Crye_G3_Shirt_MCT|
-| placeholder | FOG_Crye_G3_Shirt_MCA|
-| placeholder | FOG_Crye_G3_Shirt_MCAL|
-| placeholder | FOG_Crye_G3_Shirt_6CD|
-| placeholder | FOG_Crye_G3_Shirt_AOR1|
-| placeholder | FOG_Crye_G3_Shirt_AOR2|
-| placeholder | FOG_Crye_G3_Shirt_Black|
-| placeholder | FOG_Crye_G3_Shirt_CB|
-| placeholder | FOG_Crye_G3_Shirt_DCU|
-| placeholder | FOG_Crye_G3_Shirt_DTGR|
-| placeholder | FOG_Crye_G3_Shirt_Grey|
-| placeholder | FOG_Crye_G3_Shirt_M81|
-| placeholder | FOG_Crye_G3_Shirt_MARPAT|
-| placeholder | FOG_Crye_G3_Shirt_RDBS|
-| placeholder | FOG_Crye_G3_Shirt_TGR|
-| placeholder | FOG_Crye_G3_Shirt_RG_BlackTrim|
-| placeholder | FOG_Crye_G3_Shirt_MC_FRACU|
-| placeholder | FOG_Crye_G3_Shirt_MC_BlackTrim|
-| placeholder | FOG_Crye_G3_Shirt_MC_Patagonia|
-| placeholder | FOG_Crye_G2_Shirt_MC|
-| placeholder | FOG_Crye_G3_Shirt_Blue|
-| placeholder | FOG_Crye_G3_Shirt_AMCU|
-| placeholder | FOG_Crye_G3_Shirt_ALPF|
-| placeholder | FOG_Crye_G3_Shirt_DNC|
-| placeholder | FOG_Crye_G3_Shirt_DPM|
-| placeholder | FOG_Crye_G3_Shirt_ERDL_Red|
-| placeholder | FOG_Crye_G3_Shirt_KHK|
-| placeholder | FOG_Crye_G3_Shirt_Pantera|
-| placeholder | FOG_Crye_G3_Shirt_BTGR|
-| placeholder | FOG_Crye_G3_Shirt_KBTGR|
-| placeholder | FOG_Crye_G3_Shirt_RTGR|
-| placeholder | FOG_Crye_G3_Shirt_UCP|
+---
+[← Shirts and Jackets](Shirts-and-Jackets) · [Home](Home)
