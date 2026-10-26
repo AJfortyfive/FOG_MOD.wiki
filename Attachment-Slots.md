@@ -25,7 +25,7 @@ Slot name: `SF_Comtacs`
 
 Slot name: `FOG_ear_cover`
 
-**Goes in it:** [OpsCore AMP Headset](OpsCore-AMP-Headset), [RAC Headphones](RAC-Headphones)
+**Goes in it:** [OpsCore AMP Headphones (Helmet)](OpsCore-AMP-Headphones-Helmet), [RAC Headphones](RAC-Headphones)
 
 **Found on:** [AJs Fast SF Helmet](AJs-Fast-SF-Helmet), [Crye Airframe](Crye-Airframe), [Fast Bump Helmet](Fast-Bump-Helmet), [Fast MT Super HighCut Helmet](Fast-MT-Super-HighCut-Helmet), [Fast SF Helmet](Fast-SF-Helmet), [Galvion Caimen Helmet](Galvion-Caimen-Helmet), [MTEK Flux Helmet](MTEK-Flux-Helmet), [Team Wendy Exfil](Team-Wendy-Exfil)
 
@@ -108,16 +108,16 @@ Slot name: `FOG_FlagRoll`
 
 **Goes in it:** [Flag Roll](Flag-Roll)
 
-**Found on:** [AVS Bag Panel](AVS-Bag-Panel), [Crye ZIPON 1.0 Panel](Crye-ZIPON-1-0-Panel), [Ferro Concepts Adapt Panel](Ferro-Concepts-Adapt-Panel), [Ferro Concepts Banger Panel](Ferro-Concepts-Banger-Panel), [GMR Mini Map Panel](GMR-Mini-Map-Panel), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly)
+**Found on:** [AVS Bag Panel](AVS-Bag-Panel), [Crye ZIPON 1.0 Panel](Crye-ZIPON-1.0-Panel), [Ferro Concepts Adapt Panel](Ferro-Concepts-Adapt-Panel), [Ferro Concepts Banger Panel](Ferro-Concepts-Banger-Panel), [GMR Mini Map Panel](GMR-Mini-Map-Panel), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly)
 
 <a id="fog-headset-slot"></a>
 ## Headset
 
 Slot name: `FOG_Headset_slot`
 
-**Goes in it:** [Comtac 3 Headset](Comtac-3-Headset), [Comtac 4 Amp Headset](Comtac-4-Amp-Headset), [EARMOR M32 Headset](EARMOR-M32-Headset), [Ghost's Headset](Ghost-s-Headset), [Opscore Amp Headset](Opscore-Amp-Headset)
+**Goes in it:** [Comtac 3 Headset](Comtac-3-Headset), [Comtac 4 Amp Headset](Comtac-4-Amp-Headset), [EARMOR M32 Headset](EARMOR-M32-Headset), [Ghost's Headset](Ghosts-Headset), [OpsCore AMP Headset](OpsCore-AMP-Headset)
 
-**Found on:** [Fleece Cap](Fleece-Cap), [Ghost's New Mask](Ghost-s-New-Mask), [MICH 2000 Helmet](MICH-2000-Helmet), [MICH 2002 Helmet](MICH-2002-Helmet), [Ronin Ballcap](Ronin-Ballcap), [Watch Cap](Watch-Cap)
+**Found on:** [Fleece Cap](Fleece-Cap), [Ghost's New Mask](Ghosts-New-Mask), [MICH 2000 Helmet](MICH-2000-Helmet), [MICH 2002 Helmet](MICH-2002-Helmet), [Ronin Ballcap](Ronin-Ballcap), [Watch Cap](Watch-Cap)
 
 <a id="fog-hgu-mask"></a>
 ## HGU MFS Shield
@@ -162,7 +162,7 @@ Slot name: `FOG_big_patch_only`
 
 **Goes in it:** [Circle Patch](Circle-Patch), [Large Patch](Large-Patch), [Square Patch](Square-Patch)
 
-**Found on:** [AVS Bag Panel](AVS-Bag-Panel), [Crye ZIPON 1.0 Panel](Crye-ZIPON-1-0-Panel), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Adapt Panel](Ferro-Concepts-Adapt-Panel), [Ferro Concepts Banger Panel](Ferro-Concepts-Banger-Panel), [GMR Mini Map Panel](GMR-Mini-Map-Panel), [Medium Map Pack](Medium-Map-Pack)
+**Found on:** [AVS Bag Panel](AVS-Bag-Panel), [Crye ZIPON 1.0 Panel](Crye-ZIPON-1.0-Panel), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Adapt Panel](Ferro-Concepts-Adapt-Panel), [Ferro Concepts Banger Panel](Ferro-Concepts-Banger-Panel), [GMR Mini Map Panel](GMR-Mini-Map-Panel), [Medium Map Pack](Medium-Map-Pack)
 
 <a id="fog-lbt-pouch"></a>
 ## LBT Medkit
@@ -216,7 +216,7 @@ Slot name: `FOG_MRB_singlemag`
 
 **Goes in it:** [Single Mag Pouch](Single-Mag-Pouch), [TV110 Fast Mag Pouch](TV110-Fast-Mag-Pouch)
 
-**Found on:** [Aviation Life Support Equipment](Aviation-Life-Support-Equipment), [Crye JPC 2.0](Crye-JPC-2-0), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [FC BISON Belt](FC-BISON-Belt), [MRB Belt](MRB-Belt), [Medium Map Pack](Medium-Map-Pack), [Ronin Tactics GFB](Ronin-Tactics-GFB), [S&S Plateframe Carrier](S-S-Plateframe-Carrier)
+**Found on:** [Aviation Life Support Equipment](Aviation-Life-Support-Equipment), [Crye JPC 2.0](Crye-JPC-2.0), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [FC BISON Belt](FC-BISON-Belt), [MRB Belt](MRB-Belt), [Medium Map Pack](Medium-Map-Pack), [Ronin Tactics GFB](Ronin-Tactics-GFB), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier)
 
 <a id="nvg"></a>
 ## Night Vision
@@ -304,7 +304,7 @@ Slot name: `FOG_tourniquet`
 
 **Goes in it:** [Quick Application Tourniquet](Quick-Application-Tourniquet)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [Aviation Life Support Equipment](Aviation-Life-Support-Equipment), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [Haley Strategic D3CRX](Haley-Strategic-D3CRX), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Spiritus Systems MK4](Spiritus-Systems-MK4), [Thor Integrated Carrier](Thor-Integrated-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [Aviation Life Support Equipment](Aviation-Life-Support-Equipment), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [Haley Strategic D3CRX](Haley-Strategic-D3CRX), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Spiritus Systems MK4](Spiritus-Systems-MK4), [Thor Integrated Carrier](Thor-Integrated-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
 
 <a id="tv110adminpouch"></a>
 ## TV110 Admin Pouch
@@ -367,7 +367,7 @@ Slot name: `FOG_gren_pouch`
 
 **Goes in it:** [Admin Pouch](Admin-Pouch), [Double Grenade Pouch](Double-Grenade-Pouch), [IFAK Pouch](IFAK-Pouch), [Spiritus Admin Pouch](Spiritus-Admin-Pouch), [Spiritus Systems JSTA Pouch](Spiritus-Systems-JSTA-Pouch), [Spiritus Systems Mutant Pouch](Spiritus-Systems-Mutant-Pouch), [Spiritus Tall Admin Pouch](Spiritus-Tall-Admin-Pouch), [TV110 Admin Pouches](TV110-Admin-Pouches), [TV110 Medical Pouch](TV110-Medical-Pouch), [TV110 Single Grenade Pouch](TV110-Single-Grenade-Pouch), [TV110 Utility Pouch](TV110-Utility-Pouch)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye SPC](Crye-SPC), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [Ronin Tactics GFB](Ronin-Tactics-GFB), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Thor Integrated Carrier](Thor-Integrated-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye SPC](Crye-SPC), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [Ronin Tactics GFB](Ronin-Tactics-GFB), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Thor Integrated Carrier](Thor-Integrated-Carrier)
 
 <a id="fog-ifak-vest"></a>
 ## Vest Back Right
@@ -376,25 +376,25 @@ Slot name: `FOG_ifak_vest`
 
 **Goes in it:** [Admin Pouch](Admin-Pouch), [Double Grenade Pouch](Double-Grenade-Pouch), [IFAK Pouch](IFAK-Pouch), [Spiritus Admin Pouch](Spiritus-Admin-Pouch), [Spiritus Systems JSTA Pouch](Spiritus-Systems-JSTA-Pouch), [Spiritus Systems Mutant Pouch](Spiritus-Systems-Mutant-Pouch), [Spiritus Tall Admin Pouch](Spiritus-Tall-Admin-Pouch), [TV110 Admin Pouches](TV110-Admin-Pouches), [TV110 Medical Pouch](TV110-Medical-Pouch), [TV110 Single Grenade Pouch](TV110-Single-Grenade-Pouch), [TV110 Utility Pouch](TV110-Utility-Pouch)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [Aviation Life Support Equipment](Aviation-Life-Support-Equipment), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye SPC](Crye-SPC), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [Mystery Ranch BlackJack](Mystery-Ranch-BlackJack), [Mystery Ranch SATL](Mystery-Ranch-SATL), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Thor Integrated Carrier](Thor-Integrated-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [Aviation Life Support Equipment](Aviation-Life-Support-Equipment), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye SPC](Crye-SPC), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [Mystery Ranch BlackJack](Mystery-Ranch-BlackJack), [Mystery Ranch SATL](Mystery-Ranch-SATL), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Thor Integrated Carrier](Thor-Integrated-Carrier)
 
 <a id="fog-vest-panel"></a>
 ## Vest BackPanel
 
 Slot name: `FOG_vest_panel`
 
-**Goes in it:** [AVS Bag Panel](AVS-Bag-Panel), [Crye ZIPON 1.0 Panel](Crye-ZIPON-1-0-Panel), [Ferro Concepts Adapt Panel](Ferro-Concepts-Adapt-Panel), [Ferro Concepts Banger Panel](Ferro-Concepts-Banger-Panel), [GMR Mini Map Panel](GMR-Mini-Map-Panel), [Medium Map Pack](Medium-Map-Pack), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly)
+**Goes in it:** [AVS Bag Panel](AVS-Bag-Panel), [Crye ZIPON 1.0 Panel](Crye-ZIPON-1.0-Panel), [Ferro Concepts Adapt Panel](Ferro-Concepts-Adapt-Panel), [Ferro Concepts Banger Panel](Ferro-Concepts-Banger-Panel), [GMR Mini Map Panel](GMR-Mini-Map-Panel), [Medium Map Pack](Medium-Map-Pack), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Thor Integrated Carrier](Thor-Integrated-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Thor Integrated Carrier](Thor-Integrated-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
 
 <a id="fog-big-patch"></a>
 ## Vest Chest Accessories
 
 Slot name: `FOG_big_patch`
 
-**Goes in it:** [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
+**Goes in it:** [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-and-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [Hazard 4 Drawbridge Bag](Hazard-4-Drawbridge-Bag), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [Mystery Ranch BlackJack](Mystery-Ranch-BlackJack), [Mystery Ranch SATL](Mystery-Ranch-SATL), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Spiritus Systems MK4](Spiritus-Systems-MK4), [Thor Integrated Carrier](Thor-Integrated-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [Hazard 4 Drawbridge Bag](Hazard-4-Drawbridge-Bag), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [Mystery Ranch BlackJack](Mystery-Ranch-BlackJack), [Mystery Ranch SATL](Mystery-Ranch-SATL), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Spiritus Systems MK4](Spiritus-Systems-MK4), [Thor Integrated Carrier](Thor-Integrated-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
 
 <a id="fog-admin-small"></a>
 ## Vest Front Left
@@ -403,7 +403,7 @@ Slot name: `FOG_admin_small`
 
 **Goes in it:** [Admin Pouch](Admin-Pouch), [Double Grenade Pouch](Double-Grenade-Pouch), [IFAK Pouch](IFAK-Pouch), [Spiritus Admin Pouch](Spiritus-Admin-Pouch), [Spiritus Systems JSTA Pouch](Spiritus-Systems-JSTA-Pouch), [Spiritus Systems Mutant Pouch](Spiritus-Systems-Mutant-Pouch), [Spiritus Tall Admin Pouch](Spiritus-Tall-Admin-Pouch), [TV110 Admin Pouches](TV110-Admin-Pouches), [TV110 Medical Pouch](TV110-Medical-Pouch), [TV110 Single Grenade Pouch](TV110-Single-Grenade-Pouch), [TV110 Utility Pouch](TV110-Utility-Pouch)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye SPC](Crye-SPC), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Thor Integrated Carrier](Thor-Integrated-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye SPC](Crye-SPC), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Thor Integrated Carrier](Thor-Integrated-Carrier)
 
 <a id="fog-vestslotfr"></a>
 ## Vest Front Right
@@ -412,7 +412,7 @@ Slot name: `FOG_VestSlotFR`
 
 **Goes in it:** [Admin Pouch](Admin-Pouch), [Double Grenade Pouch](Double-Grenade-Pouch), [IFAK Pouch](IFAK-Pouch), [Spiritus Admin Pouch](Spiritus-Admin-Pouch), [Spiritus Systems JSTA Pouch](Spiritus-Systems-JSTA-Pouch), [Spiritus Systems Mutant Pouch](Spiritus-Systems-Mutant-Pouch), [Spiritus Tall Admin Pouch](Spiritus-Tall-Admin-Pouch), [TV110 Admin Pouches](TV110-Admin-Pouches), [TV110 Medical Pouch](TV110-Medical-Pouch), [TV110 Single Grenade Pouch](TV110-Single-Grenade-Pouch), [TV110 Utility Pouch](TV110-Utility-Pouch)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye SPC](Crye-SPC), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly), [Thor Integrated Carrier](Thor-Integrated-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye SPC](Crye-SPC), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly), [Thor Integrated Carrier](Thor-Integrated-Carrier)
 
 <a id="vestpouch"></a>
 ## Vest Pouch
@@ -421,7 +421,7 @@ Slot name: `VestPouch`
 
 **Goes in it:** [AVS Mag Pouches](AVS-Mag-Pouches), [AVS Mag Pouches (Folded)](AVS-Mag-Pouches-Folded), [BlueForce Mag Pouches](BlueForce-Mag-Pouches), [DOPE Mag Pouches](DOPE-Mag-Pouches), [DoubleWide Pouch](DoubleWide-Pouch), [FC KTAR Mag Pouches](FC-KTAR-Mag-Pouches), [FC TEAR Mag Pouches](FC-TEAR-Mag-Pouches), [Kangaroo Mag Pouches](Kangaroo-Mag-Pouches), [LV119 Placard](LV119-Placard), [Micro Flight Chassis](Micro-Flight-Chassis), [Paraclete Placard](Paraclete-Placard), [Spiritus Systems CCS Placard](Spiritus-Systems-CCS-Placard), [TV110 Magazine Pouches](TV110-Magazine-Pouches)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly), [Thor Integrated Carrier](Thor-Integrated-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly), [Thor Integrated Carrier](Thor-Integrated-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
 
 <a id="fog-vest-belly"></a>
 ## Vest Pouch Belly
@@ -430,7 +430,7 @@ Slot name: `FOG_vest_belly`
 
 **Goes in it:** [Ferro Concepts Dangler](Ferro-Concepts-Dangler), [Ferro Concepts Trauma Roll](Ferro-Concepts-Trauma-Roll), [Shaw Dangler](Shaw-Dangler), [Spiritus Systems Dangler](Spiritus-Systems-Dangler), [Spiritus Systems Lunchbox Dangler](Spiritus-Systems-Lunchbox-Dangler)
 
-**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2-0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [Haley Strategic D3CRX](Haley-Strategic-D3CRX), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Spiritus Systems MK4](Spiritus-Systems-MK4), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
+**Found on:** [511 TacTec Plate Carrier](511-TacTec-Plate-Carrier), [CQC Osprey MK4A](CQC-Osprey-MK4A), [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC), [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier), [Crye JPC 2.0](Crye-JPC-2.0), [Crye Precision LV-119](Crye-Precision-LV-119), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [Crye SPC](Crye-SPC), [Dynamic Principles Plate Carrier](Dynamic-Principles-Plate-Carrier), [FCPC V5](FCPC-V5), [First Spear Siege-R](First-Spear-Siege-R), [Haley Strategic D3CRX](Haley-Strategic-D3CRX), [IOTV Gen4 Body Armor](IOTV-Gen4-Body-Armor), [JPC Plate Carrier](JPC-Plate-Carrier), [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier), [MMAC Plate Carrier](MMAC-Plate-Carrier), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Spiritus Systems MK4](Spiritus-Systems-MK4), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
 
 <a id="fog-vitaminbottle"></a>
 ## Vitamin Bottle

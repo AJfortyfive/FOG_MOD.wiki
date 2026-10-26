@@ -9,7 +9,7 @@ Armored plate carriers and unarmored chest rigs.
 | [CQC Osprey MK4A](CQC-Osprey-MK4A) | 10 | Vest | 6×5 | – | 0.8 |
 | [Cage Plate Carrier CPC](Cage-Plate-Carrier-CPC) | 10 | Vest | 4×4 | – | 0.6 |
 | [Crye AVS Plate Carrier](Crye-AVS-Plate-Carrier) | 7 | Vest | 4×4 | – | 0.6 |
-| [Crye JPC 2.0](Crye-JPC-2-0) | 12 | Vest | 5×5 | – | 0.5 |
+| [Crye JPC 2.0](Crye-JPC-2.0) | 12 | Vest | 5×5 | – | 0.5 |
 | [Crye Precision LV-119](Crye-Precision-LV-119) | 14 | Vest | 5×5 | – | 0.5 |
 | [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV) | 14 | Vest | 5×5 | – | 0.5 |
 | [Crye SPC](Crye-SPC) | 13 | Vest | 4×4 | – | 0.5 |
@@ -22,7 +22,7 @@ Armored plate carriers and unarmored chest rigs.
 | [LBT 6094 Plate Carrier](LBT-6094-Plate-Carrier) | 13 | Vest | 4×4 | – | 0.6 |
 | [MMAC Plate Carrier](MMAC-Plate-Carrier) | 10 | Vest | 4×4 | – | 0.6 |
 | [PACA Soft Armor](PACA-Soft-Armor) | 1 | Vest | 5×5 | – | 0.5 |
-| [S&S Plateframe Carrier](S-S-Plateframe-Carrier) | 16 | Vest | 5×5 | – | 0.5 |
+| [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier) | 16 | Vest | 5×5 | – | 0.5 |
 | [Spiritus Systems MK4](Spiritus-Systems-MK4) | 8 | Vest | 3×3 | 20 | 0.3 |
 | [Thor Integrated Carrier](Thor-Integrated-Carrier) | 17 | Vest | 5×5 | – | 0.8 |
 | [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier) | 7 | Vest | 4×4 | – | 0.5 |

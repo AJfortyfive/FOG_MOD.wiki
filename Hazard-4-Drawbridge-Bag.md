@@ -18,7 +18,7 @@
 
 - **Chemlight**
 - **Radio**
-- **[Vest Chest Accessories](Attachment-Slots#fog-big-patch)**: [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
+- **[Vest Chest Accessories](Attachment-Slots#fog-big-patch)**: [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-and-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
 - **Tool**: [BoltCutters](BoltCutters), [DownRange Tomahawk](DownRange-Tomahawk), [SOCOM Slammer](SOCOM-Slammer)
 
 ## Variants (15)

@@ -20,7 +20,7 @@
 ## Attachment slots
 
 - **[Night Vision](Attachment-Slots#nvg)**
-- **[Headset](Attachment-Slots#fog-headset-slot)**: [Comtac 3 Headset](Comtac-3-Headset), [Comtac 4 Amp Headset](Comtac-4-Amp-Headset), [EARMOR M32 Headset](EARMOR-M32-Headset), [Ghost's Headset](Ghost-s-Headset), [Opscore Amp Headset](Opscore-Amp-Headset)
+- **[Headset](Attachment-Slots#fog-headset-slot)**: [Comtac 3 Headset](Comtac-3-Headset), [Comtac 4 Amp Headset](Comtac-4-Amp-Headset), [EARMOR M32 Headset](EARMOR-M32-Headset), [Ghost's Headset](Ghosts-Headset), [OpsCore AMP Headset](OpsCore-AMP-Headset)
 - **[Small Morale Patch](Attachment-Slots#fog-small-patch)**: [Small Patch](Small-Patch)
 - **[Battery Pack](Attachment-Slots#sf-battpack)**: [FAST SF Battery Pack](FAST-SF-Battery-Pack), [FC Torus Battery Pack](FC-Torus-Battery-Pack), [IR_Marker](IR-Marker), [MOHOC Helmet Camera](MOHOC-Helmet-Camera), [Manta Strobe](Manta-Strobe)
 

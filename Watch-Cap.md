@@ -14,7 +14,7 @@
 
 ## Attachment slots
 
-- **[Headset](Attachment-Slots#fog-headset-slot)**: [Comtac 3 Headset](Comtac-3-Headset), [Comtac 4 Amp Headset](Comtac-4-Amp-Headset), [EARMOR M32 Headset](EARMOR-M32-Headset), [Ghost's Headset](Ghost-s-Headset), [Opscore Amp Headset](Opscore-Amp-Headset)
+- **[Headset](Attachment-Slots#fog-headset-slot)**: [Comtac 3 Headset](Comtac-3-Headset), [Comtac 4 Amp Headset](Comtac-4-Amp-Headset), [EARMOR M32 Headset](EARMOR-M32-Headset), [Ghost's Headset](Ghosts-Headset), [OpsCore AMP Headset](OpsCore-AMP-Headset)
 
 ## Variants (7)
 

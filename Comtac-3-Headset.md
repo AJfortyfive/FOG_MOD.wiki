@@ -14,7 +14,7 @@
 
 ## Fits on
 
-[Fleece Cap](Fleece-Cap), [Ghost's New Mask](Ghost-s-New-Mask), [MICH 2000 Helmet](MICH-2000-Helmet), [MICH 2002 Helmet](MICH-2002-Helmet), [Ronin Ballcap](Ronin-Ballcap), [Watch Cap](Watch-Cap)
+[Fleece Cap](Fleece-Cap), [Ghost's New Mask](Ghosts-New-Mask), [MICH 2000 Helmet](MICH-2000-Helmet), [MICH 2002 Helmet](MICH-2002-Helmet), [Ronin Ballcap](Ronin-Ballcap), [Watch Cap](Watch-Cap)
 
 ## Variants (13)
 

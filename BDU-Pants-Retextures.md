@@ -8,9 +8,9 @@
 
 | Variant | Classname |
 |---|---|
-| Pants Black | `FOG_BDU_Pants_Black` |
-| Pants Ranger Green | `FOG_BDU_Pants_RG` |
-| Pants Tan | `FOG_BDU_Pants_Tan` |
+| Black | `FOG_BDU_Pants_Black` |
+| Ranger Green | `FOG_BDU_Pants_RG` |
+| Tan | `FOG_BDU_Pants_Tan` |
 
 
 ---

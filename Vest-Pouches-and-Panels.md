@@ -9,7 +9,7 @@ Mag pouches, placards, admin pouches, danglers, back panels and other vest attac
 | [AVS Mag Pouches (Folded)](AVS-Mag-Pouches-Folded) | 11 | Vest Pouch | 4×3 | 12 |  |
 | [Admin Pouch](Admin-Pouch) | 11 | TV110 Admin Pouch |  | 9 |  |
 | [BlueForce Mag Pouches](BlueForce-Mag-Pouches) | 7 | Vest Pouch | 4×3 | 12 |  |
-| [Crye ZIPON 1.0 Panel](Crye-ZIPON-1-0-Panel) | 13 | Vest BackPanel | 4×4 | 12 |  |
+| [Crye ZIPON 1.0 Panel](Crye-ZIPON-1.0-Panel) | 13 | Vest BackPanel | 4×4 | 12 |  |
 | [DOPE Mag Pouches](DOPE-Mag-Pouches) | 12 | Vest Pouch | 4×3 | 12 |  |
 | [Double Grenade Pouch](Double-Grenade-Pouch) | 5 | TV110 Admin Pouch |  | – |  |
 | [DoubleWide Pouch](DoubleWide-Pouch) | 12 | Vest Pouch | 4×3 | 12 |  |
@@ -31,7 +31,7 @@ Mag pouches, placards, admin pouches, danglers, back panels and other vest attac
 | [Micro Flight Chassis](Micro-Flight-Chassis) | 8 | Vest Pouch | 4×3 | 12 |  |
 | [Paraclete Placard](Paraclete-Placard) | 6 | Vest Pouch | 4×3 | 12 |  |
 | [Quick Application Tourniquet](Quick-Application-Tourniquet) | 1 | Tourniquet |  | – |  |
-| [S&S NavBoard FlipMod](S-S-NavBoard-FlipMod) | 1 | Vest Chest Accessories | 2×2 | – |  |
+| [S&S NavBoard FlipMod](S-and-S-NavBoard-FlipMod) | 1 | Vest Chest Accessories | 2×2 | – |  |
 | [Shaw Dangler](Shaw-Dangler) | 14 | Vest Pouch Belly |  | 9 |  |
 | [Spiritus Admin Pouch](Spiritus-Admin-Pouch) | 6 | TV110 Admin Pouch |  | 9 |  |
 | [Spiritus Systems CCS Placard](Spiritus-Systems-CCS-Placard) | 11 | Vest Pouch | 4×4 | 18 |  |

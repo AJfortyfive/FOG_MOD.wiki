@@ -26,6 +26,13 @@
 - [Attachment Slots](Attachment-Slots)
 - [Reading Item Stats](Reading-Item-Stats)
 
+**Modding FOG**
+- [Modding FOG](Modding-FOG)
+- [Inheritance and Overrides](Modding-Inheritance-and-Overrides)
+- [Retextures](Modding-Retextures)
+- [Config Overrides](Modding-Config-Overrides)
+- [Modding Reference](Modding-Reference)
+
 **Server Owners**
 - [Server Setup](Server-Setup)
 - [Classname List](Classname-List)

@@ -17,7 +17,7 @@
 ## Attachment slots
 
 - **Radio**
-- **[Vest Chest Accessories](Attachment-Slots#fog-big-patch)**: [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
+- **[Vest Chest Accessories](Attachment-Slots#fog-big-patch)**: [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-and-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
 - **[Tourniquet](Attachment-Slots#fog-tourniquet)**: [Quick Application Tourniquet](Quick-Application-Tourniquet)
 - **[MRB SingleMag](Attachment-Slots#fog-mrb-singlemag)**: [Single Mag Pouch](Single-Mag-Pouch), [TV110 Fast Mag Pouch](TV110-Fast-Mag-Pouch)
 - **[Vest Pouch](Attachment-Slots#vestpouch)**: [AVS Mag Pouches](AVS-Mag-Pouches), [AVS Mag Pouches (Folded)](AVS-Mag-Pouches-Folded), [BlueForce Mag Pouches](BlueForce-Mag-Pouches), [DOPE Mag Pouches](DOPE-Mag-Pouches), [DoubleWide Pouch](DoubleWide-Pouch), [FC KTAR Mag Pouches](FC-KTAR-Mag-Pouches), [FC TEAR Mag Pouches](FC-TEAR-Mag-Pouches), [Kangaroo Mag Pouches](Kangaroo-Mag-Pouches), [5 more](Attachment-Slots#vestpouch)

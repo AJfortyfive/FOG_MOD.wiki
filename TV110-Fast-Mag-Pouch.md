@@ -13,7 +13,7 @@
 
 ## Fits on
 
-[Aviation Life Support Equipment](Aviation-Life-Support-Equipment), [Crye JPC 2.0](Crye-JPC-2-0), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [FC BISON Belt](FC-BISON-Belt), [MRB Belt](MRB-Belt), [Medium Map Pack](Medium-Map-Pack), [Ronin Tactics GFB](Ronin-Tactics-GFB), [S&S Plateframe Carrier](S-S-Plateframe-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
+[Aviation Life Support Equipment](Aviation-Life-Support-Equipment), [Crye JPC 2.0](Crye-JPC-2.0), [Crye Precision LV-MBAV](Crye-Precision-LV-MBAV), [FC BISON Belt](FC-BISON-Belt), [MRB Belt](MRB-Belt), [Medium Map Pack](Medium-Map-Pack), [Ronin Tactics GFB](Ronin-Tactics-GFB), [S&S Plateframe Carrier](S-and-S-Plateframe-Carrier), [Wartech LBSTV110 Plate Carrier](Wartech-LBSTV110-Plate-Carrier)
 
 ## Variants (7)
 

@@ -4,7 +4,7 @@
 
 Forward Operator Gear (FOG) adds modern tactical clothing and gear to DayZ: plate carriers with modular pouches, helmets with working NVGs, lights and headsets, and hundreds of shirts, pants, boots and bags in real-world camo patterns. [Get it on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2931560672).
 
-**230 items · 1973 classnames**
+**228 items · 1973 classnames**
 
 ## Gear
 
@@ -15,7 +15,7 @@ Forward Operator Gear (FOG) adds modern tactical clothing and gear to DayZ: plat
 | [Hats and Headsets](Hats-and-Headsets) | 11 | 56 |
 | [Helmets](Helmets) | 11 | 111 |
 | [Helmet Accessories](Helmet-Accessories) | 17 | 96 |
-| [Night Vision](Night-Vision) | 10 | 21 |
+| [Night Vision](Night-Vision) | 8 | 21 |
 | [Masks and Gas Masks](Masks-and-Gas-Masks) | 11 | 45 |
 | [Eyewear](Eyewear) | 2 | 9 |
 | [Gloves](Gloves) | 6 | 60 |
@@ -35,6 +35,14 @@ Forward Operator Gear (FOG) adds modern tactical clothing and gear to DayZ: plat
 - [Keybinds and Actions](Keybinds-and-Actions): sleeves, NVG flip, helmet lights
 - [Attachment Slots](Attachment-Slots): what fits where on vests, belts and helmets
 - [Reading Item Stats](Reading-Item-Stats): what insulation, wetness and damage reduction mean
+
+## Modding FOG
+
+- [Modding FOG](Modding-FOG): start here, what you can and can't change
+- [Inheritance and Overrides](Modding-Inheritance-and-Overrides): classes, parents and requiredAddons
+- [Retextures](Modding-Retextures): new colour variants of FOG items
+- [Config Overrides](Modding-Config-Overrides): attachments, armour and other values
+- [Modding Reference](Modding-Reference): base classes, patches and texture selections for every item
 
 ## Server Owners
 

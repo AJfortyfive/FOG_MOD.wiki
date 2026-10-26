@@ -821,18 +821,18 @@ FOG_Fleececap_RG
 FOG_Fleececap_White
 ```
 
-**[Ghost's Headset](Ghost-s-Headset)**
+**[Ghost's Headset](Ghosts-Headset)**
 ```
 FOG_Ghost_Headset_Tan
 ```
 
-**[Knight's Mask](Knight-s-Mask)**
+**[Knight's Mask](Knights-Mask)**
 ```
 FOG_Knight_Mask
 FOG_Knight_Mask_Black
 ```
 
-**[Opscore Amp Headset](Opscore-Amp-Headset)**
+**[OpsCore AMP Headset](OpsCore-AMP-Headset)**
 ```
 FOG_AMP_Headset_Black
 FOG_AMP_Headset_Grey
@@ -1188,7 +1188,7 @@ FOG_MOHOC
 FOG_Manta_Strobe_Tan
 ```
 
-**[OpsCore AMP Headset](OpsCore-AMP-Headset)**
+**[OpsCore AMP Headphones (Helmet)](OpsCore-AMP-Headphones-Helmet)**
 ```
 FOG_AMP_Black
 FOG_AMP_MC
@@ -1206,16 +1206,12 @@ FOG_FastMT_RAC_Tan
 
 ## Night Vision
 
-**[GPNVG Elite (GPNVG Elite B)](GPNVG-Elite-GPNVG-Elite-B)**
+**[GPNVG Elite](GPNVG-Elite)**
 ```
+FOG_GPNVG_Elite
 FOG_GPNVG_Elite_B
 FOG_GPNVG_Elite_T
 FOG_GPNVG_Elite_W
-```
-
-**[GPNVG Elite (GPNVG Elite)](GPNVG-Elite-GPNVG-Elite)**
-```
-FOG_GPNVG_Elite
 ```
 
 **[L3Harris ANVIS9](L3Harris-ANVIS9)**
@@ -1235,16 +1231,12 @@ FOG_GPNVG_Tan
 FOG_GPNVG_GSGM_Tan
 ```
 
-**[PVS-31 (PVS31 FDE)](PVS-31-PVS31-FDE)**
+**[PVS-31](PVS-31)**
 ```
+FOG_PVS31
 FOG_PVS31_FDE
 FOG_PVS31_FDE_Wrapped
 FOG_PVS31_Wrapped
-```
-
-**[PVS-31 (PVS31)](PVS-31-PVS31)**
-```
-FOG_PVS31
 ```
 
 **[PVS-31A](PVS-31A)**
@@ -1308,7 +1300,7 @@ FOG_Dripclava_Tan449
 FOG_Dripclava_White
 ```
 
-**[Ghost's New Mask](Ghost-s-New-Mask)**
+**[Ghost's New Mask](Ghosts-New-Mask)**
 ```
 FOG_Ghost_Mask_Black
 FOG_Ghost_Mask_Black_Gold
@@ -1613,7 +1605,7 @@ FOG_Vest_AVS_MC
 FOG_Vest_AVS_RG
 ```
 
-**[Crye JPC 2.0](Crye-JPC-2-0)**
+**[Crye JPC 2.0](Crye-JPC-2.0)**
 ```
 FOG_Vest_JPC2_AOR1
 FOG_Vest_JPC2_AOR2
@@ -1803,7 +1795,7 @@ FOG_Vest_MMAC_RG
 FOG_Vest_PACA_Black
 ```
 
-**[S&S Plateframe Carrier](S-S-Plateframe-Carrier)**
+**[S&S Plateframe Carrier](S-and-S-Plateframe-Carrier)**
 ```
 FOG_Vest_Plateframe_AOR1
 FOG_Vest_Plateframe_AOR2
@@ -1939,7 +1931,7 @@ FOG_Pouch_Mag_BlueFor_MC
 FOG_Pouch_Mag_BlueFor_RG
 ```
 
-**[Crye ZIPON 1.0 Panel](Crye-ZIPON-1-0-Panel)**
+**[Crye ZIPON 1.0 Panel](Crye-ZIPON-1.0-Panel)**
 ```
 FOG_Panel_CryeZipon_AOR1
 FOG_Panel_CryeZipon_AOR2
@@ -2224,7 +2216,7 @@ FOG_Placard_Paraclete_White
 FOG_Tourniquet
 ```
 
-**[S&S NavBoard FlipMod](S-S-NavBoard-FlipMod)**
+**[S&S NavBoard FlipMod](S-and-S-NavBoard-FlipMod)**
 ```
 FOG_NavBoard
 ```

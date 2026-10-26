@@ -19,7 +19,7 @@ Covers, headphones, battery packs, lights, mandibles and visors that attach to F
 | [IR_Marker](IR-Marker) | 1 | Battery Pack |  | – |  |
 | [MOHOC Helmet Camera](MOHOC-Helmet-Camera) | 1 | Battery Pack |  | – |  |
 | [Manta Strobe](Manta-Strobe) | 1 | Battery Pack |  | – |  |
-| [OpsCore AMP Headset](OpsCore-AMP-Headset) | 5 | Arm Headphones |  | – |  |
+| [OpsCore AMP Headphones (Helmet)](OpsCore-AMP-Headphones-Helmet) | 5 | Arm Headphones |  | – |  |
 | [RAC Headphones](RAC-Headphones) | 3 | Arm Headphones |  | – |  |
 
 96 classnames in this category.

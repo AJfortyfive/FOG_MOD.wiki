@@ -21,7 +21,7 @@
 ## Attachment slots
 
 - **Shoulder**: [SOCOM Slammer](SOCOM-Slammer)
-- **[Vest Chest Accessories](Attachment-Slots#fog-big-patch)**: [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
+- **[Vest Chest Accessories](Attachment-Slots#fog-big-patch)**: [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-and-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
 - **[Vest Back Right](Attachment-Slots#fog-ifak-vest)**: [Admin Pouch](Admin-Pouch), [Double Grenade Pouch](Double-Grenade-Pouch), [IFAK Pouch](IFAK-Pouch), [Spiritus Admin Pouch](Spiritus-Admin-Pouch), [Spiritus Systems JSTA Pouch](Spiritus-Systems-JSTA-Pouch), [Spiritus Systems Mutant Pouch](Spiritus-Systems-Mutant-Pouch), [Spiritus Tall Admin Pouch](Spiritus-Tall-Admin-Pouch), [TV110 Admin Pouches](TV110-Admin-Pouches), [3 more](Attachment-Slots#fog-ifak-vest)
 - **Belt Back**
 - **Belt Right**

@@ -16,7 +16,7 @@
 
 | Variant | Classname |
 |---|---|
-| Tarsier | `FOG_Tarsier` |
+| Standard | `FOG_Tarsier` |
 
 
 ---

@@ -17,7 +17,7 @@
 ## Attachment slots
 
 - **Radio**
-- **[Vest Chest Accessories](Attachment-Slots#fog-big-patch)**: [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
+- **[Vest Chest Accessories](Attachment-Slots#fog-big-patch)**: [Circle Patch](Circle-Patch), [FMA ShockProof Phone Case](FMA-ShockProof-Phone-Case), [Ferro Concepts Admin Pouch](Ferro-Concepts-Admin-Pouch), [Large Patch](Large-Patch), [S&S NavBoard FlipMod](S-and-S-NavBoard-FlipMod), [Square Patch](Square-Patch)
 - **[Tourniquet](Attachment-Slots#fog-tourniquet)**: [Quick Application Tourniquet](Quick-Application-Tourniquet)
 - **[Vest Pouch Belly](Attachment-Slots#fog-vest-belly)**: [Ferro Concepts Dangler](Ferro-Concepts-Dangler), [Ferro Concepts Trauma Roll](Ferro-Concepts-Trauma-Roll), [Shaw Dangler](Shaw-Dangler), [Spiritus Systems Dangler](Spiritus-Systems-Dangler), [Spiritus Systems Lunchbox Dangler](Spiritus-Systems-Lunchbox-Dangler)
 

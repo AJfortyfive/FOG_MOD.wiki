@@ -21,7 +21,7 @@
 
 - **[Night Vision](Attachment-Slots#nvg)**
 - **[Task Light](Attachment-Slots#fog-hmtl)**: [Helmet Mounted Task Light](Helmet-Mounted-Task-Light)
-- **[Arm Headphones](Attachment-Slots#fog-ear-cover)**: [OpsCore AMP Headset](OpsCore-AMP-Headset), [RAC Headphones](RAC-Headphones)
+- **[Arm Headphones](Attachment-Slots#fog-ear-cover)**: [OpsCore AMP Headphones (Helmet)](OpsCore-AMP-Headphones-Helmet), [RAC Headphones](RAC-Headphones)
 - **[Small Morale Patch](Attachment-Slots#fog-small-patch)**: [Small Patch](Small-Patch)
 - **[Battery Pack](Attachment-Slots#sf-battpack)**: [FAST SF Battery Pack](FAST-SF-Battery-Pack), [FC Torus Battery Pack](FC-Torus-Battery-Pack), [IR_Marker](IR-Marker), [MOHOC Helmet Camera](MOHOC-Helmet-Camera), [Manta Strobe](Manta-Strobe)
 

@@ -11,7 +11,7 @@
 
 ## Fits on
 
-[AVS Bag Panel](AVS-Bag-Panel), [Crye ZIPON 1.0 Panel](Crye-ZIPON-1-0-Panel), [Ferro Concepts Adapt Panel](Ferro-Concepts-Adapt-Panel), [Ferro Concepts Banger Panel](Ferro-Concepts-Banger-Panel), [GMR Mini Map Panel](GMR-Mini-Map-Panel), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly)
+[AVS Bag Panel](AVS-Bag-Panel), [Crye ZIPON 1.0 Panel](Crye-ZIPON-1.0-Panel), [Ferro Concepts Adapt Panel](Ferro-Concepts-Adapt-Panel), [Ferro Concepts Banger Panel](Ferro-Concepts-Banger-Panel), [GMR Mini Map Panel](GMR-Mini-Map-Panel), [Spiritus Systems Panel Assembly](Spiritus-Systems-Panel-Assembly)
 
 ## Variants (3)
 

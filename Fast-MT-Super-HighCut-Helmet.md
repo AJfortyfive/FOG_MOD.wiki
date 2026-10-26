@@ -22,7 +22,7 @@
 - **[Night Vision](Attachment-Slots#nvg)**
 - **[Task Light](Attachment-Slots#fog-hmtl)**: [Helmet Mounted Task Light](Helmet-Mounted-Task-Light)
 - **[Arc Headphones](Attachment-Slots#sf-comtacs)**: [Comtac 3 Headphones](Comtac-3-Headphones), [Comtac IV](Comtac-IV), [EARMOR M32 Headset (Helmet Mount)](EARMOR-M32-Headset-Helmet-Mount)
-- **[Arm Headphones](Attachment-Slots#fog-ear-cover)**: [OpsCore AMP Headset](OpsCore-AMP-Headset), [RAC Headphones](RAC-Headphones)
+- **[Arm Headphones](Attachment-Slots#fog-ear-cover)**: [OpsCore AMP Headphones (Helmet)](OpsCore-AMP-Headphones-Helmet), [RAC Headphones](RAC-Headphones)
 - **[Fast MT Mandible](Attachment-Slots#fog-mand)**: [FAST MT Mandable](FAST-MT-Mandable)
 - **[Fast MT Cover](Attachment-Slots#fog-mt-cover)**: [FAST MT Cover](FAST-MT-Cover)
 - **[Small Morale Patch](Attachment-Slots#fog-small-patch)**: [Small Patch](Small-Patch)
